@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  align-items: center;
+}
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+}
+body {
+  color: #252b42;
+  background: #fff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  padding: 20px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  color: #ff6a00;
+}
+
+.nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #252b42;
+  font-weight: 500;
+}
+
+/* Hero */
+.hero {
+  background-image: url(/Rectangle\ 48\ \(2\).png);
+  position: relative;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  position:absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+  position: relative;
+  color: #fff;
+  text-align: center;
+}
+
+.subtitle {
+  color: #ff6a00;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 20px 0;
+}
+
+.hero p {
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+}
+
+/* Buttons */
+.btn {
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 0 10px;
+}
+
+.primary {
+  background: #ff6a00;
+  color: #fff;
+}
+
+.outline {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.dark {
+  background: #252b42;
+  color: #fff;
+}
+
+/* How it works */
+.how {
+  padding: 100px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 70px;
+}
+
+.how-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+  gap: 40px;
+ 
+}
+
+.how-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.how img {
+  width: 200px;
+}
+
+.how-text span {
+  color: #ff6a00;
+  font-weight: 600;
+}
+
+.how-text h3 {
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.how-text p {
+  color: #737373;
+  max-width: 400px;
+}
+.right {
+  float: right;
+}
+
+
+/* CTA */
+.cta {
+  color: #fff;
+  padding: 100px 0;
+  text-align: center;
+  background-image: url(/Rectangle\ 47.png);
+}
+
+.cta h2 {
+  font-size: 40px;
+}
+
+.cta p {
+  margin: 20px 0 40px;
+  opacity: 0.8;
+}
+
+/* Footer */
+.footer {
+  padding: 40px 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #737373;
+}
+
+
